@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Análise e Desenvolvimento de Sistemas",
+    "data": [{ "id": "1", "Nome": "Bruna", "CPF": "222.222.222-00", "Nascimento": "22/02/2002", "Ano": "2022" },
+      { "id": "2", "Nome": "Lucas", "CPF": "333.333.333-00", "Nascimento": "23/03/2003", "Ano": "2023" }
+    ]
+  },
+  {
+    "title": "Engenharia de Software",
+    "data": [{ "id": "3", "Nome": "Gabi", "CPF": "444.444.444-44", "Nascimento": "24/04/2004", "Ano": "2024" },
+      { "id": "4", "Nome": "Alice", "CPF": "555.555.555-55", "Nascimento": "25/05/2005", "Ano": "2025" }
+    ]
+  },
+  {
+    "title":" Tecnologia da Informação",
+    "data": [{ "id": "5", "Nome": "Carlos", "CPF": "666.666.666-66", "Nascimento": "26/06/2001", "Ano": "2021" },
+      { "id": "6", "Nome": "Marina", "CPF": "777.777.777-77", "Nascimento": "27/07/2000", "Ano": "2020" }
+    ]
+  },
+  {
+    "title": "Segurança da Informação",
+    "data": [{ "id": "7", "Nome": "Rafael", "CPF": "888.888.888-88", "Nascimento": "28/08/2002", "Ano": "2022" },
+      { "id": "8", "Nome": "Juliana", "CPF": "999.999.999-99", "Nascimento": "29/09/2003", "Ano": "2023" }
+    ]
+  }
+]

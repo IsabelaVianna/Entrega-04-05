@@ -1,0 +1,14 @@
+import React from 'react';
+import { View, SafeAreaView } from 'react-native';
+import Conteudo from './Conteudo'; // Como estão na mesma pasta, o caminho é ./
+
+export default function App() {
+  return (
+    // O flex: 1 aqui é o que "puxa" o conteúdo para aparecer na tela
+    <SafeAreaView style={{ flex: 1, backgroundColor: '#fff' }}>
+      <View style={{ flex: 1 }}>
+        <Conteudo />
+      </View>
+    </SafeAreaView>
+  );
+}
